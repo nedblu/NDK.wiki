@@ -1,5 +1,3 @@
-# StoryboardIdentifiable
-
 This protocol is providing us the following interface:
 
 ```swift
